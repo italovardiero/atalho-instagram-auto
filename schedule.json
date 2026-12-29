@@ -30,17 +30,24 @@
       "image": "story-03.jpg"
     },
     {
-      "id": "2027-01-01-post",
-      "when": "2027-01-01T17:00",
+      "id": "2027-01-01-virada",
+      "when": "2027-01-01T00:00",
       "type": "IMAGE",
-      "image": "post-2027-tres-numeros.jpg",
-      "caption": "Feliz 2027! 💚 Antes de qualquer meta, anota esses 3 números. Quem sabe o número 2 já sai na frente.\nSalva e preenche hoje 👇\n\n#financaspessoais #metas2027 #educacaofinanceira #organizacaofinanceira"
+      "image": "post-virada-2027.jpg",
+      "caption": "00:00. 🎆 Feliz 2027!\nO ano começou com o extrato em branco: 365 dias e nenhum real gasto ainda.\nA melhor hora pra organizar o dinheiro é antes do primeiro gasto. Salva esse post e começa o ano com a planilha aberta 💚\n\n#feliz2027 #anonovo #financaspessoais #educacaofinanceira"
     },
     {
       "id": "2027-01-01-story",
       "when": "2027-01-01T10:00",
       "type": "STORIES",
       "image": "story-04.jpg"
+    },
+    {
+      "id": "2027-01-01-post",
+      "when": "2027-01-01T17:00",
+      "type": "IMAGE",
+      "image": "post-2027-tres-numeros.jpg",
+      "caption": "Feliz 2027! 💚 Antes de qualquer meta, anota esses 3 números. Quem sabe o número 2 já sai na frente.\nSalva e preenche hoje 👇\n\n#financaspessoais #metas2027 #educacaofinanceira #organizacaofinanceira"
     },
     {
       "id": "2027-01-02-reel",
