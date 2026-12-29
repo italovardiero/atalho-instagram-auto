@@ -1,0 +1,46 @@
+name: Publicar no Instagram
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # a cada 10 minutos (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:
+    inputs:
+      somente_teste:
+        description: "Só testar a conexão (não publica nada)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testar conexão
+        if: github.event_name == 'workflow_dispatch' && inputs.somente_teste
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python publish.py --check
+      - name: Publicar o que estiver na hora
+        if: github.event_name == 'schedule' || !inputs.somente_teste
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python publish.py
+      - name: Salvar o que já foi publicado
+        if: always() && (github.event_name == 'schedule' || !inputs.somente_teste)
+        run: |
+          git config user.name "atalho-bot"
+          git config user.email "atalho-bot@users.noreply.github.com"
+          git add published.json
+          git diff --cached --quiet || (git commit -m "Publicados: $(date -u +%FT%RZ)" && git push)
