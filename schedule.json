@@ -3,7 +3,7 @@
   "posts": [
     {
       "id": "2026-12-30-reel",
-      "when": "2026-12-30T19:30",
+      "when": "2026-12-29T20:15",
       "type": "REELS",
       "video": "reel-01.mp4",
       "cover": "reel-01-capa.jpg",
@@ -11,13 +11,13 @@
     },
     {
       "id": "2026-12-30-story",
-      "when": "2026-12-30T19:40",
+      "when": "2026-12-29T20:25",
       "type": "STORIES",
       "image": "story-02.jpg"
     },
     {
       "id": "2026-12-31-reel",
-      "when": "2026-12-31T11:30",
+      "when": "2026-12-30T19:30",
       "type": "REELS",
       "video": "reel-02.mp4",
       "cover": "reel-02-capa.jpg",
@@ -25,7 +25,7 @@
     },
     {
       "id": "2026-12-31-story",
-      "when": "2026-12-31T11:40",
+      "when": "2026-12-30T19:40",
       "type": "STORIES",
       "image": "story-03.jpg"
     },
