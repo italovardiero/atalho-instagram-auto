@@ -1,0 +1,209 @@
+{
+  "timezone": "America/Sao_Paulo",
+  "posts": [
+    {
+      "id": "2026-12-30-reel",
+      "when": "2026-12-30T19:30",
+      "type": "REELS",
+      "video": "reel-01.mp4",
+      "cover": "reel-01-capa.jpg",
+      "caption": "A fatura de janeiro chegou. Eu gastei ela inteira em dezembro. 😶🎄\nE a sua, já chegou? Comenta aqui 👇 · Parte 2 amanhã\n\nAtalho Studio · Ep. 02 · Parte 1/2\n#financaspessoais #faturadocartao #educacaofinanceira #dinheiro"
+    },
+    {
+      "id": "2026-12-30-story",
+      "when": "2026-12-30T19:40",
+      "type": "STORIES",
+      "image": "story-02.jpg"
+    },
+    {
+      "id": "2026-12-31-reel",
+      "when": "2026-12-31T11:30",
+      "type": "REELS",
+      "video": "reel-02.mp4",
+      "cover": "reel-02-capa.jpg",
+      "caption": "R$ 1.840 de fatura e R$ 340 pra 31 dias. Fechou sem rotativo. 💚\nComenta PLANILHA que eu te mando o link ↗ · A Parte 1 tá no perfil\n\nAtalho Studio · Ep. 02 · Parte 2/2\n#financaspessoais #planilhafinanceira #faturadocartao #dinheiro"
+    },
+    {
+      "id": "2026-12-31-story",
+      "when": "2026-12-31T11:40",
+      "type": "STORIES",
+      "image": "story-03.jpg"
+    },
+    {
+      "id": "2027-01-01-post",
+      "when": "2027-01-01T17:00",
+      "type": "IMAGE",
+      "image": "post-2027-tres-numeros.jpg",
+      "caption": "Feliz 2027! 💚 Antes de qualquer meta, anota esses 3 números. Quem sabe o número 2 já sai na frente.\nSalva e preenche hoje 👇\n\n#financaspessoais #metas2027 #educacaofinanceira #organizacaofinanceira"
+    },
+    {
+      "id": "2027-01-01-story",
+      "when": "2027-01-01T10:00",
+      "type": "STORIES",
+      "image": "story-04.jpg"
+    },
+    {
+      "id": "2027-01-02-reel",
+      "when": "2027-01-02T20:00",
+      "type": "REELS",
+      "video": "reel-03.mp4",
+      "cover": "reel-03-capa.jpg",
+      "caption": "O João pediu R$ 2.000 e ainda deve R$ 300 do ano passado. 😬\nVocê emprestaria? Comenta 1 (empresto) ou 2 (não empresto) 👇\n\nAtalho Studio · Você faria? #1\n#financaspessoais #dinheiro #emprestimo #educacaofinanceira"
+    },
+    {
+      "id": "2027-01-02-story",
+      "when": "2027-01-02T20:10",
+      "type": "STORIES",
+      "image": "story-06.jpg"
+    },
+    {
+      "id": "2027-01-03-carrossel",
+      "when": "2027-01-03T19:00",
+      "type": "CAROUSEL",
+      "images": [
+        "carrossel-janeiro-sem-susto-01.jpg",
+        "carrossel-janeiro-sem-susto-02.jpg",
+        "carrossel-janeiro-sem-susto-03.jpg",
+        "carrossel-janeiro-sem-susto-04.jpg",
+        "carrossel-janeiro-sem-susto-05.jpg",
+        "carrossel-janeiro-sem-susto-06.jpg",
+        "carrossel-janeiro-sem-susto-07.jpg",
+        "carrossel-janeiro-sem-susto-08.jpg"
+      ],
+      "caption": "Janeiro chega com tudo junto: fatura, IPVA, IPTU, material escolar… Arrasta e confere quais vão cair pra você 👉\nSalva pra planejar o mês.\n\n#financaspessoais #janeiro #ipva #educacaofinanceira"
+    },
+    {
+      "id": "2027-01-04-reel",
+      "when": "2027-01-04T19:30",
+      "type": "REELS",
+      "video": "reel-04.mp4",
+      "cover": "reel-04-capa.jpg",
+      "caption": "Nenhuma parcela passava de R$ 189. Juntas, eram R$ 1.140 por mês. 😳\nVocê sabe quanto paga de parcela? Comenta o seu total 👇 · Parte 2 amanhã\n\nAtalho Studio · Ep. 03 · Parte 1/2\n#financaspessoais #parcelas #cartaodecredito #dinheiro"
+    },
+    {
+      "id": "2027-01-04-story",
+      "when": "2027-01-04T19:40",
+      "type": "STORIES",
+      "image": "story-02.jpg"
+    },
+    {
+      "id": "2027-01-05-reel",
+      "when": "2027-01-05T19:30",
+      "type": "REELS",
+      "video": "reel-05.mp4",
+      "cover": "reel-05-capa.jpg",
+      "caption": "Sem ganhar 1 real a mais, o João fecha setembro com R$ 2.367 guardados. 💚\nComenta PLANILHA que eu te mando o link ↗ · A Parte 1 tá no perfil\n\nAtalho Studio · Ep. 03 · Parte 2/2\n#financaspessoais #planilhafinanceira #parcelas #reservadeemergencia"
+    },
+    {
+      "id": "2027-01-05-story",
+      "when": "2027-01-05T19:40",
+      "type": "STORIES",
+      "image": "story-03.jpg"
+    },
+    {
+      "id": "2027-01-06-post",
+      "when": "2027-01-06T12:00",
+      "type": "IMAGE",
+      "image": "post-20-reais-por-dia.jpg",
+      "caption": "R$ 20 por dia não parece nada. Até você fazer a conta do ano. ☕🍔📱\nMarca aquele amigo que precisa ver isso 👇\n\n#financaspessoais #dinheiro #economia #educacaofinanceira"
+    },
+    {
+      "id": "2027-01-07-reel",
+      "when": "2027-01-07T19:30",
+      "type": "REELS",
+      "video": "reel-06.mp4",
+      "cover": "reel-06-capa.jpg",
+      "caption": "R$ 9 por dia. R$ 3.285 por ano. ☕\nQual é o seu “cafezinho”? Comenta aí 👇\n\nAtalho Studio · Conta de padaria\n#financaspessoais #economia #dinheiro #cafezinho"
+    },
+    {
+      "id": "2027-01-07-story",
+      "when": "2027-01-07T19:40",
+      "type": "STORIES",
+      "image": "story-06.jpg"
+    },
+    {
+      "id": "2027-01-08-carrossel",
+      "when": "2027-01-08T12:00",
+      "type": "CAROUSEL",
+      "images": [
+        "carrossel-salario-com-dono-01.jpg",
+        "carrossel-salario-com-dono-02.jpg",
+        "carrossel-salario-com-dono-03.jpg",
+        "carrossel-salario-com-dono-04.jpg",
+        "carrossel-salario-com-dono-05.jpg",
+        "carrossel-salario-com-dono-06.jpg",
+        "carrossel-salario-com-dono-07.jpg"
+      ],
+      "caption": "Caiu o salário? Antes de gastar, faz essa conta. Arrasta 👉 e comenta a sua porcentagem.\nA Planilha Financeira 2027 faz isso por você: link na bio ↗\n\n#financaspessoais #parcelas #planilhafinanceira #organizacaofinanceira"
+    },
+    {
+      "id": "2027-01-08-story",
+      "when": "2027-01-08T12:10",
+      "type": "STORIES",
+      "image": "story-03.jpg"
+    },
+    {
+      "id": "2027-01-09-post",
+      "when": "2027-01-09T11:00",
+      "type": "IMAGE",
+      "image": "post-tipo-de-gastador.jpg",
+      "caption": "Rafael, João ou Bia: qual desses é você? 😅 Comenta o seu (e marca quem é o outro).\n\n#financaspessoais #dinheiro #educacaofinanceira #humor"
+    },
+    {
+      "id": "2027-01-10-reel",
+      "when": "2027-01-10T20:00",
+      "type": "REELS",
+      "video": "reel-07.mp4",
+      "cover": "reel-07-capa.jpg",
+      "caption": "Ela ganha R$ 5.400, eu ganho R$ 3.600. A gente divide tudo meio a meio. Justo? 🤔\nComenta o que você acha 👇 · Parte 2 amanhã\n\nAtalho Studio · Ep. 04 · Parte 1/2\n#financaspessoais #casal #dinheiroacasal #educacaofinanceira"
+    },
+    {
+      "id": "2027-01-10-story",
+      "when": "2027-01-10T20:10",
+      "type": "STORIES",
+      "image": "story-02.jpg"
+    },
+    {
+      "id": "2027-01-11-reel",
+      "when": "2027-01-11T19:30",
+      "type": "REELS",
+      "video": "reel-08.mp4",
+      "cover": "reel-08-capa.jpg",
+      "caption": "Mudamos pra proporcional: 60/40. Os dois ficam com 67% do que ganham. 💚\nComenta PLANILHA que eu te mando o link ↗ · A Parte 1 tá no perfil\n\nAtalho Studio · Ep. 04 · Parte 2/2\n#financaspessoais #casal #planilhafinanceira #dinheiroacasal"
+    },
+    {
+      "id": "2027-01-11-story",
+      "when": "2027-01-11T19:40",
+      "type": "STORIES",
+      "image": "story-03.jpg"
+    },
+    {
+      "id": "2027-01-12-carrossel",
+      "when": "2027-01-12T20:00",
+      "type": "CAROUSEL",
+      "images": [
+        "carrossel-contas-a-dois-01.jpg",
+        "carrossel-contas-a-dois-02.jpg",
+        "carrossel-contas-a-dois-03.jpg",
+        "carrossel-contas-a-dois-04.jpg",
+        "carrossel-contas-a-dois-05.jpg",
+        "carrossel-contas-a-dois-06.jpg"
+      ],
+      "caption": "Meio a meio, proporcional ou conta da casa? Arrasta 👉 e manda pro seu par.\nComo vocês dividem aí?\n\n#casal #financaspessoais #dinheiroacasal #organizacaofinanceira"
+    },
+    {
+      "id": "2027-01-13-reel",
+      "when": "2027-01-13T19:30",
+      "type": "REELS",
+      "video": "reel-09.mp4",
+      "cover": "reel-09-capa.jpg",
+      "caption": "Caiu um bônus de R$ 1.000. Quita a fatura de R$ 800 ou viaja com a Bia? ✈️💳\nComenta 1 ou 2 👇\n\nAtalho Studio · Você faria? #2\n#financaspessoais #dinheiro #educacaofinanceira #decisao"
+    },
+    {
+      "id": "2027-01-13-story",
+      "when": "2027-01-13T19:40",
+      "type": "STORIES",
+      "image": "story-06.jpg"
+    }
+  ]
+}
